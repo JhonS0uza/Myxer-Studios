@@ -1,0 +1,168 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:
+  linear-gradient(
+  to bottom,
+  #05060a,
+  #090b14
+  );
+
+  color:white;
+
+  font-family:'Inter', sans-serif;
+
+  min-height:100vh;
+
+  overflow-x:hidden;
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+.closed-section{
+  width:100%;
+
+  padding:40px;
+
+  display:flex;
+  justify-content:center;
+}
+
+.closed-box{
+  width:100%;
+  max-width:900px;
+
+  background:#0b0c12;
+
+  border-radius:32px;
+
+  padding:60px;
+
+  text-align:center;
+
+  border:1px solid rgba(255,255,255,0.06);
+
+  box-shadow:
+  0 0 40px rgba(128,0,255,0.15);
+}
+
+/* ========================= */
+/* TEXTOS */
+/* ========================= */
+
+.subtitle{
+  color:#9b5cff;
+
+  letter-spacing:4px;
+  font-size:13px;
+
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:48px;
+
+  line-height:1.2;
+
+  font-family:'Orbitron', sans-serif;
+
+  margin-bottom:25px;
+}
+
+.description{
+  color:#b7b7b7;
+
+  font-size:20px;
+
+  margin-bottom:40px;
+}
+
+/* ========================= */
+/* IMAGEM */
+/* ========================= */
+
+.cow-image{
+  width:100%;
+  max-width:650px;
+
+  height:350px;
+
+  margin:0 auto 40px;
+
+  border-radius:24px;
+
+  overflow:hidden;
+
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+.cow-image img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+/* ========================= */
+/* BOTÃO */
+/* ========================= */
+
+.back-button{
+  display:inline-block;
+
+  padding:18px 30px;
+
+  border-radius:18px;
+
+  background:
+  linear-gradient(
+  135deg,
+  #8f3cff,
+  #5d00ff
+  );
+
+  color:white;
+
+  font-weight:600;
+
+  text-decoration:none;
+
+  transition:0.3s;
+}
+
+.back-button:hover{
+  transform:translateY(-4px);
+
+  box-shadow:
+  0 0 25px rgba(128,0,255,0.35);
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media(max-width:900px){
+
+  .closed-box{
+    padding:40px 25px;
+  }
+
+  h1{
+    font-size:30px;
+  }
+
+  .description{
+    font-size:17px;
+  }
+
+  .cow-image{
+    height:240px;
+  }
+
+}
